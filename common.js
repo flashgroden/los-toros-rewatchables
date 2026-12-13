@@ -1,4 +1,4 @@
-const MEMBERS=['Greg','Keith','David','Steele','Will'];
+const MEMBERS=['Greg','Keith','David','Steele','Will','Matt'];
 const LT_BUILD='v1.1.3';
 
 function currentPerson(){const n=localStorage.getItem('lt_person');return MEMBERS.includes(n)?n:null}
